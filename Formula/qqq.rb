@@ -6,28 +6,28 @@
 class Qqq < Formula
   desc "Command-line client and terminal UI for QQQ applications"
   homepage "https://git.kof22.com/QRun-IO/qqq-cli"
-  version "1.1.1"
+  version "1.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v#{version}/qqq-darwin-arm64"
-      sha256 "c58858a3edaee6e239b69a574fd60757aba2786269498b64b560927afb2ccb0f"
+      sha256 "15a83a069a4ba3d0846d740b479fb1fed3dbca5e3a8c01e105c86323d3acfc55"
     end
     on_intel do
       url "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v#{version}/qqq-darwin-x64"
-      sha256 "7272bb96cf4111e23199d3e56f4e56d76e4697c74ff25faf028c4d6aa20c3109"
+      sha256 "9a8ad36d6e3f3ba496c9341570efa4fb2ce6aa2f3abbb58038d2bbfbf4bc28be"
     end
   end
 
   on_linux do
     on_arm do
       url "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v#{version}/qqq-linux-arm64"
-      sha256 "0a9d8a3e6f69157129840424a74579b089d30915ce6b201eaa3562f83ae56673"
+      sha256 "880a4803f07ff2c38b16b27c2712f2d3dd64560cfe9455485ec8a7a553b1edd4"
     end
     on_intel do
       url "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v#{version}/qqq-linux-x64"
-      sha256 "167999b2c097e6ddc09fa0f202794c557330117a5b270a33da3dad6f922dc722"
+      sha256 "9194de3824c514774fc6651b9e2ee155c39c62520dd1c618281b6ea2bca86b5e"
     end
   end
 
